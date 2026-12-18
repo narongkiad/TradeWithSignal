@@ -1,0 +1,18 @@
+# Windows Toast Notification (WinRT)
+winrt-runtime>=2.0.0
+winrt-Windows.ApplicationModel>=2.0.0
+winrt-Windows.Foundation>=2.0.0
+winrt-Windows.Foundation.Collections>=2.0.0
+winrt-Windows.UI.Notifications>=2.0.0
+winrt-Windows.UI.Notifications.Management>=2.0.0
+
+# MetaTrader 5
+MetaTrader5>=5.0.45
+
+# Telegram Bot (async v20+)
+python-telegram-bot>=21.0
+
+# Environment & Testing
+python-dotenv>=1.0.1
+pytest>=8.0.0
+
